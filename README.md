@@ -1,163 +1,46 @@
-# 🚀 pf9-mngt — Engineering Operations Platform
+# Hi, I'm Erez 👋
 
-A self-hosted operational layer designed for **engineering teams managing multi-tenant cloud environments at scale.**
-Built to solve real Day-2 operational gaps in Platform9 / OpenStack environments at MSP scale.
-
-👉 https://github.com/erezrozenbaum/pf9-mngt
-
+I design and build **operating systems for real businesses**: platforms that turn goals, decisions and daily
+operations into structured, governed work. 28+ years in IT, Engineering Manager, building and operating
+multi-tenant cloud environments, MSP platforms and automation systems.
 
 ---
 
-## 📈 Project Scale
+## ErezAgent — the AI Company Operating System
 
-- 🏗️ 18-container microservices — designed for production deployment
-- 📈 670+ commits, actively evolving — established codebase
-- ✅ 583 passing tests — comprehensive test coverage (see tests/)
-- 🔒 Kubernetes-native — Helm charts + ArgoCD GitOps
-- 🎮 Demo mode — full product experience without Platform9
+<a href="https://github.com/erezagent/erezagent">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erezagent/erezagent/main/media/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/erezagent/erezagent/main/media/banner-light.svg">
+    <img src="https://raw.githubusercontent.com/erezagent/erezagent/main/media/banner-dark.svg" alt="ErezAgent: the AI Company Operating System" width="100%">
+  </picture>
+</a>
 
----
+ErezAgent helps owners build, run and improve a business. It connects your goals and decisions, AI agents and your
+own team, and your customer operations in one system that runs on your infrastructure. You set the direction and
+approve what matters.
 
-## 🎥 Demo
+- **Governed execution** — 41 specialized agents work through 362 named skills, and every action passes the same
+  checks: role, risk, autonomy tier and spending limit, with approval where the risk calls for it.
+- **Evidence-backed decisions** — an Executive Board that says where the evidence is thin, Decision Lab on your own
+  data, and a full audit trail of what ran, who approved it and what it cost.
+- **Runs where you decide** — self-hosted on Windows, macOS, Linux or Kubernetes, in English, Hebrew and Arabic,
+  with a phone app, voice, Telegram and WhatsApp.
 
-[![pf9-mngt demo](https://img.youtube.com/vi/V0z5-HKVWts/0.jpg)](https://www.youtube.com/watch?v=V0z5-HKVWts)
+👉 **[erezagent.com](https://erezagent.com)** · [Showcase repository](https://github.com/erezagent/erezagent) ·
+[Videos](https://www.youtube.com/@ErezAgent)
 
-Short walkthrough showing:
-- Inventory visibility  
-- Snapshot automation  
-- VM restore workflows  
-- Migration planning 
-
----
-
-## 👋 About Me
-
-I design and build **operational platforms for real production environments**.
-
-Focused on:
-- Multi-tenant cloud operations (MSP scale)
-- Day-2 automation and governance
-- Migration from VMware to open platforms
-- Turning operational chaos into structured systems
-
+<p align="center"><a href="https://youtu.be/i_iQhdxWcp4"><img src="https://raw.githubusercontent.com/erezagent/erezagent/main/media/film-preview.gif" alt="Watch: A day running a small business with ErezAgent" width="90%"></a><br><b><a href="https://youtu.be/i_iQhdxWcp4">Watch: a day running a small business with ErezAgent (3:32)</a></b></p>
 
 ---
 
-## 🎯 Who This Is For
+## Another project
 
-- MSP engineering teams  
-- Cloud platform teams  
-- Enterprises operating Platform9 / OpenStack at scale 
-
----
-
-## 💡 What This Platform Actually Solves
-
-Built from real production gaps:
-
-- No persistent infrastructure inventory  
-- No automated restore workflows  
-- No snapshot SLA visibility  
-- No structured onboarding for tenants  
-- No structured migration planning from VMware environments
-- Limited cross-project operational visibility  
+- **[pf9-mngt](https://github.com/erezrozenbaum/pf9-mngt)** — an open-source operations platform for Platform9 /
+  OpenStack at MSP scale: inventory, snapshot automation, restore orchestration, migration planning and governance.
 
 ---
 
-## 🧠 Core Capabilities
+## Contact
 
-### 🌍 Multi-Cluster / Multi-Region Operations
-- Single control plane across environments
-- Cross-region visibility and management
-- Designed for MSP-scale operations
-
-### 📦 Inventory Intelligence
-- Full infrastructure inventory (servers, volumes, networks, etc.)
-- Historical tracking with change detection
-- PostgreSQL-backed with JSONB + delta logic
-
-### 🛡️ Snapshot Automation & Compliance
-- Policy-driven snapshot scheduling
-- Metadata-based automation (daily / monthly / retention)
-- Compliance reporting per tenant / volume
-
-### 🔁 VM Restore Orchestration
-- Structured restore workflows
-- Not just snapshot creation — actual recovery operations
-
-### 🔄 Migration Planning (VMware → Platform9/OpenStack)
-- RVTools-based ingestion
-- Capacity planning (CPU, RAM, storage)
-- Migration wave design + downtime estimation
-- Target readiness validation (flavors, networks, tenants)
-
-### 🧾 Governance, Audit & Operations
-- Full audit logs
-- RBAC with LDAP integration
-- Change tracking across infrastructure
-
-### 🧰 Runbooks & Ticketing
-- Tier1 / Tier2 operational workflows
-- Structured execution with escalation paths
-- Designed for real support teams
-
-### 📊 Metering & Reporting
-- Usage visibility
-- Foundation for chargeback / showback
-
-### 🔔 Notification System
-- Operational alerts and event-driven workflows
-
----
-
-## ⚙️ Platform Architecture
-
-![PF9-MNGT Operational Control Plane](assets/Architecture.png)
-
-
----
-
-## 🎯 Why This Exists
-
-This is not a replacement for Platform9.
-
-It is built to **extend it** with the operational capabilities engineering teams actually need in production:
-
-- Visibility  
-- Control  
-- Automation  
-- Governance  
-- Migration readiness  
-
----
-
-## 🧠 Strategic Perspective
-
-This project reflects a broader shift:
-
-From infrastructure management  
-→ to operational systems engineering
-
-Because at scale, infrastructure is the easy part.
-
----
-
-## 🧠 Background
-
-28+ years in IT, Engineering Manager, building and operating:
-
-
-- Multi-tenant cloud environments  
-- MSP platforms  
-- Infrastructure automation systems  
-
-Focused on turning **operational complexity into structured systems**.
-
----
-
-## 📫 Contact
-
-- GitHub: @erezrozenbaum
-📧 Email: erez.rozenbaum@gmail.com  
-📍 Location: Israel  
-   
+📧 erez@erezagent.com · 📍 Israel
